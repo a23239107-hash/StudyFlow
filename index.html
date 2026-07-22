@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Asif | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <h1>Mohammad Asif</h1>
+    </div>
+
+    <!-- Cursor Glow -->
+    <div id="cursor-glow"></div>
+
+    <!-- Navigation -->
+<nav>
+
+    <a href="index.html">🏠 Home</a>
+
+    <a href="pages/notes.html">📚 Notes</a>
+
+    <a href="pages/papers.html">📄 Papers</a>
+
+    <a href="pages/tools.html">🧮 Tools</a>
+
+    <a href="pages/profile.html">👤 Profile</a>
+
+    <a href="pages/settings.html">⚙️ Settings</a>
+
+    <button id="theme-btn" onclick="toggleTheme()">
+        🌙
+    </button>
+
+</nav>  
+    <!-- Search -->
+
+<section id="search">
+
+    <input type="text" id="searchBox" placeholder="🔍 Search Here...">
+
+    <button onclick="searchWebsite()">
+        Search
+    </button>
+
+</section>
+<div class="logo">
+
+    <img src="images/logo.png" alt="StudyFlow Logo">
+
+</div>
+    <!-- Hero Section -->
+
+    <section id="home" class="hero">
+
+        <img src="images/asif.jpg" alt="Mohammad Asif" class="hero-img">
+
+        <h1>Mohammad Asif</h1>
+
+        <h3>
+            <span id="typing"></span>
+        </h3>
+
+        <p>
+            I am learning HTML, CSS and JavaScript.<br>
+            My goal is to become a Professional Web Developer and App Developer.
+        </p>
+
+        <a href="#projects" class="btn">View My Projects</a>
+
+        <p class="visitor">
+            👥 Visitors :
+            <span id="visitor">0</span>
+        </p>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! My name is <strong>Mohammad Asif</strong>.
+            I am a student and passionate about Web Development.
+            I love creating modern websites and in the future I want
+            to become a Full Stack Developer and App Developer.
+        </p>
+
+    </section>
+
+    <!-- Skills Section -->
+
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <p>HTML</p>
+
+        <div class="bar">
+            <div class="html">90%</div>
+        </div>
+
+        <p>CSS</p>
+
+        <div class="bar">
+            <div class="css">80%</div>
+        </div>
+
+        <p>JavaScript</p>
+
+        <div class="bar">
+            <div class="js">40%</div>
+        </div>
+
+    </section>
+        <!-- StudyFlow -->
+
+    <section id="studyflow">
+
+        <h2>📚 StudyFlow</h2>
+
+        <p>Your Smart Study Partner</p>
+
+        <div class="study-card">
+
+            <h3>📄 Previous Year Papers</h3>
+
+            <p>Download board papers easily.</p>
+
+            <select>
+                <option>Select Class</option>
+                <option>Class 10</option>
+                <option>Class 12</option>
+            </select>
+
+            <select>
+                <option>Select Subject</option>
+                <option>Math</option>
+                <option>Science</option>
+                <option>English</option>
+                <option>Hindi</option>
+                <option>Social Science</option>
+            </select>
+
+            <button>Download Paper</button>
+
+        </div>
+
+        <div class="study-card">
+
+            <h3>📚 Notes</h3>
+
+            <p>Simple Notes for Quick Revision.</p>
+
+            <button>Open Notes</button>
+
+        </div>
+
+        <div class="study-card">
+
+            <h3>⏳ Study Timer</h3>
+
+            <h2 id="timer">25:00</h2>
+
+            <button onclick="startTimer()">Start Timer</button>
+
+        </div>
+
+        <div class="study-card">
+
+            <h3>🎯 Daily Goal</h3>
+
+            <input type="text" placeholder="Enter Today's Goal">
+
+            <button>Save Goal</button>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project">
+
+            <h3>Portfolio Website</h3>
+
+            <p>Modern Portfolio Website built using HTML, CSS and JavaScript.</p>
+
+        </div>
+
+        <div class="project">
+
+            <h3>StudyFlow</h3>
+
+            <p>A Smart Study Platform for Students.</p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea rows="5" placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+    <!-- Social -->
+
+    <section id="social">
+
+        <h2>Follow Me</h2>
+
+        <div class="social-links">
+
+            <a href="#">📘 Facebook</a>
+
+            <a href="#">📷 Instagram</a>
+
+            <a href="#">▶️ YouTube</a>
+
+            <a href="#">💻 GitHub</a>
+
+        </div>
+
+    </section>
+    <!-- Resume -->
+
+<section id="resume">
+
+    <h2>📄 My Resume</h2>
+
+    <p>You can download my latest resume below.</p>
+
+    <a href="resume/resume.pdf" download class="btn">
+        Download Resume
+    </a>
+
+</section>
+<!-- CGPA Calculator -->
+
+<section id="cgpa">
+
+    <h2>🎓 CGPA Calculator</h2>
+
+    <div class="study-card">
+
+        <input type="number" id="cgpaInput" placeholder="Enter Your CGPA">
+
+        <button onclick="calculateCGPA()">
+            Convert To Percentage
+        </button>
+
+        <h2 id="cgpaResult">0%</h2>
+
+    </div>
+
+</section>
+<!-- Notes -->
+
+<section id="notes">
+
+    <h2>📚 Study Notes</h2>
+
+    <div class="study-card">
+
+        <h3>Class 10 Notes</h3>
+
+        <p>Download easy revision notes.</p>
+
+        <a href="notes/class10-notes.pdf" download class="btn">
+            Download Notes
+        </a>
+
+    </div>
+
+    <div class="study-card">
+
+        <h3>Class 12 Notes</h3>
+
+        <p>Download subject wise notes.</p>
+
+        <a href="notes/class12-notes.pdf" download class="btn">
+            Download Notes
+        </a>
+
+    </div>
+
+</section>
+<!-- Previous Year Papers -->
+
+<section id="papers">
+
+    <h2>📄 Previous Year Papers</h2>
+
+    <div class="study-card">
+
+        <h3>Class 10</h3>
+
+        <p>Download Previous Year Papers</p>
+
+        <a href="papers/class10-math.pdf" download class="btn">
+            📘 Math Paper
+        </a>
+
+        <br><br>
+
+        <a href="papers/class10-science.pdf" download class="btn">
+            🧪 Science Paper
+        </a>
+
+    </div>
+
+    <div class="study-card">
+
+        <h3>Class 12</h3>
+
+        <p>Download Previous Year Papers</p>
+
+        <a href="papers/class12-math.pdf" download class="btn">
+            📘 Math Paper
+        </a>
+
+        <br><br>
+
+        <a href="papers/class12-physics.pdf" download class="btn">
+            ⚛ Physics Paper
+        </a>
+
+    </div>
+
+</section>
+<!-- Marks Calculator -->
+
+<section id="marks">
+
+    <h2>📝 Marks Calculator</h2>
+
+    <div class="study-card">
+
+        <input type="number" id="m1" placeholder="Subject 1 Marks">
+
+        <input type="number" id="m2" placeholder="Subject 2 Marks">
+
+        <input type="number" id="m3" placeholder="Subject 3 Marks">
+
+        <input type="number" id="m4" placeholder="Subject 4 Marks">
+
+        <input type="number" id="m5" placeholder="Subject 5 Marks">
+
+        <button onclick="calculateMarks()">
+            Calculate Result
+        </button>
+
+        <h3 id="totalMarksResult">Total : 0 / 500</h3>
+
+        <h3 id="percentageResult">Percentage : 0%</h3>
+
+        <h3 id="gradeResult">Grade : -</h3>
+
+    </div>
+
+</section>
+<!-- Daily Task Manager -->
+
+<section id="tasks">
+
+    <h2>📋 Daily Task Manager</h2>
+
+    <div class="study-card">
+
+        <input type="text" id="taskInput" placeholder="Enter New Task">
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+</section>
+<!-- Smart Calculator -->
+
+<section id="calculator">
+
+    <h2>🧮 Smart Calculator</h2>
+
+    <div class="study-card">
+
+        <input type="number" id="num1" placeholder="First Number">
+
+        <input type="number" id="num2" placeholder="Second Number">
+
+        <button onclick="add()">➕ Add</button>
+
+        <button onclick="subtract()">➖ Subtract</button>
+
+        <button onclick="multiply()">✖ Multiply</button>
+
+        <button onclick="divide()">➗ Divide</button>
+
+        <h2 id="calcResult">Result : 0</h2>
+
+    </div>
+
+</section>
+<!-- Study Planner -->
+
+<section id="planner">
+
+    <h2>📅 Study Planner</h2>
+
+    <div class="study-card">
+
+        <input type="text" id="subjectName" placeholder="Subject Name">
+
+        <input type="number" id="studyHours" placeholder="Study Hours">
+
+        <button onclick="addStudyPlan()">
+            Add Plan
+        </button>
+
+        <ul id="plannerList"></ul>
+
+    </div>
+
+</section>
+<!-- Dashboard -->
+
+<section id="dashboard">
+
+    <h2>📊 Student Dashboard</h2>
+
+    <div class="dashboard-box">
+
+        <div class="dashboard-card">
+            <h3>📚 Notes</h3>
+            <h1>120+</h1>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>📄 Papers</h3>
+            <h1>80+</h1>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>👨‍🎓 Students</h3>
+            <h1>500+</h1>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>⭐ Rating</h3>
+            <h1>4.9</h1>
+        </div>
+
+    </div>
+
+</section>
+<section id="progress">
+
+<h2>📈 Study Progress</h2>
+
+<div class="study-card">
+
+<h3>Today's Progress</h3>
+
+<progress value="70" max="100"></progress>
+
+<p>70% Completed</p>
+
+</div>
+
+</section>
+<!-- Attendance Calculator -->
+
+<section id="attendance">
+
+    <h2>📅 Attendance Calculator</h2>
+
+    <div class="study-card">
+
+        <input type="number" id="totalClasses" placeholder="Total Classes">
+
+        <input type="number" id="attendedClasses" placeholder="Attended Classes">
+
+        <button onclick="calculateAttendance()">
+            Calculate Attendance
+        </button>
+
+        <h2 id="attendanceResult">Attendance : 0%</h2>
+
+    </div>
+
+</section>
+<!-- Exam Countdown -->
+
+<section id="countdown">
+
+    <h2>⏳ Exam Countdown</h2>
+
+    <div class="study-card">
+
+        <input type="date" id="examDate">
+
+        <button onclick="startCountdown()">
+            Check Remaining Days
+        </button>
+
+        <h2 id="countdownResult">Remaining Days : 0</h2>
+
+    </div>
+
+</section>
+<!-- Study Streak -->
+
+<section id="streak">
+
+    <h2>🔥 Daily Study Streak</h2>
+
+    <div class="study-card">
+
+        <h3 id="streakCount">Current Streak : 0 Days</h3>
+
+        <button onclick="increaseStreak()">
+            ✅ I Studied Today
+        </button>
+
+        <button onclick="resetStreak()">
+            ❌ Reset Streak
+        </button>
+
+    </div>
+
+</section>
+<!-- Student Profile -->
+
+<section id="profile">
+
+    <h2>👤 Student Profile</h2>
+
+    <div class="profile-card">
+
+        <img src="images/asif.jpg" alt="Mohammad Asif">
+
+        <h3>Mohammad Asif</h3>
+
+        <p>Student | Web Developer | Future App Developer</p>
+
+        <div class="profile-info">
+
+            <p>🎂 Age : 16</p>
+
+            <p>📍 Delhi, India</p>
+
+            <p>💻 HTML • CSS • JavaScript</p>
+
+        </div>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </div>
+
+</section>
+<!-- Login -->
+
+<section id="login">
+
+    <h2>🔐 Student Login</h2>
+
+    <div class="study-card">
+
+        <input type="email" id="loginEmail" placeholder="Enter Email">
+
+        <input type="password" id="loginPassword" placeholder="Enter Password">
+
+        <button onclick="loginUser()">
+            Login
+        </button>
+
+        <p id="loginMessage"></p>
+
+    </div>
+
+</section>
+<!-- Signup -->
+
+<section id="signup">
+
+    <h2>📝 Create Account</h2>
+
+    <div class="study-card">
+
+        <input type="text" id="signupName" placeholder="Full Name">
+
+        <input type="email" id="signupEmail" placeholder="Email Address">
+
+        <input type="password" id="signupPassword" placeholder="Create Password">
+
+        <button onclick="signupUser()">
+            Create Account
+        </button>
+
+        <p id="signupMessage"></p>
+
+    </div>
+
+</section>
+<!-- Edit Profile -->
+
+<section id="editProfile">
+
+    <h2>✏️ Edit Profile</h2>
+
+    <div class="study-card">
+
+        <input type="text" id="editName" placeholder="Enter New Name">
+
+        <input type="text" id="editSkill" placeholder="Enter Your Skill">
+
+        <button onclick="saveProfile()">
+            Save Profile
+        </button>
+
+        <h3 id="profileStatus"></h3>
+
+    </div>
+
+</section>
+<!-- Settings -->
+
+<section id="settings">
+
+    <h2>⚙️ Settings</h2>
+
+    <div class="study-card">
+
+        <button onclick="clearData()">
+            🗑 Clear Saved Data
+        </button>
+
+        <button onclick="showInfo()">
+            ℹ Website Info
+        </button>
+
+    </div>
+
+</section>
+<!-- Notifications -->
+
+<section id="notifications">
+
+    <h2>🔔 Notifications</h2>
+
+    <div class="study-card">
+
+        <button onclick="showNotification()">
+            Show Notification
+        </button>
+
+        <p id="notifyText"></p>
+
+    </div>
+
+</section>
+<!-- Website Statistics -->
+
+<section id="stats">
+
+    <h2>📊 Website Statistics</h2>
+
+    <div class="dashboard-box">
+
+        <div class="dashboard-card">
+            <h3>Total Pages</h3>
+            <h1>15+</h1>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Tools</h3>
+            <h1>10+</h1>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Features</h3>
+            <h1>25+</h1>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Version</h3>
+            <h1>1.0</h1>
+        </div>
+
+    </div>
+
+</section>
+    <!-- Scroll To Top -->
+
+    <button id="topBtn">⬆</button>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>Mohammad Asif</h3>
+
+        <p>Web Developer | Future App Developer</p>
+
+        <p>© 2026 All Rights Reserved</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

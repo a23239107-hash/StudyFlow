@@ -1,0 +1,874 @@
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+    line-height:1.6;
+}
+
+/* Navigation */
+
+nav{
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:25px;
+    padding:15px 30px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:50px;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:cyan;
+}
+
+#theme-btn{
+    background:cyan;
+    border:none;
+    padding:8px 14px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid cyan;
+    margin-bottom:20px;
+    transition:.4s;
+}
+
+.hero-img:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px cyan;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero h3{
+    color:cyan;
+    margin:10px 0;
+}
+
+.hero p{
+    max-width:700px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 35px;
+    background:cyan;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px cyan;
+}
+/* Sections */
+
+section{
+    padding:100px 10%;
+}
+
+h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:cyan;
+}
+
+/* Skills */
+
+.bar{
+    width:100%;
+    background:#222;
+    border-radius:30px;
+    margin-bottom:25px;
+    overflow:hidden;
+}
+
+.bar div{
+    padding:12px;
+    text-align:right;
+    color:white;
+    font-weight:bold;
+}
+
+.html{
+    width:90%;
+    background:#ff5722;
+}
+
+.css{
+    width:80%;
+    background:#2196f3;
+}
+
+.js{
+    width:40%;
+    background:#ffd600;
+    color:black;
+}
+
+/* StudyFlow */
+
+#studyflow{
+    text-align:center;
+}
+
+.study-card{
+    width:300px;
+    display:inline-block;
+    margin:20px;
+    padding:25px;
+    background:rgba(255,255,255,.08);
+    border-radius:20px;
+    backdrop-filter:blur(15px);
+    transition:.4s;
+}
+
+.study-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px cyan;
+}
+
+.study-card button,
+.study-card select,
+.study-card input{
+    width:100%;
+    padding:12px;
+    margin-top:12px;
+    border:none;
+    border-radius:10px;
+}
+/* Projects */
+
+#projects{
+    text-align:center;
+}
+
+.project{
+    width:320px;
+    display:inline-block;
+    margin:20px;
+    padding:25px;
+    background:rgba(255,255,255,.08);
+    border-radius:20px;
+    backdrop-filter:blur(15px);
+    transition:.4s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px cyan;
+}
+
+/* Contact */
+
+#contact{
+    text-align:center;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+form button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:cyan;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+form button:hover{
+    background:white;
+}
+
+/* Social */
+
+#social{
+    text-align:center;
+}
+
+.social-links{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.social-links a{
+    text-decoration:none;
+    color:white;
+    padding:12px 20px;
+    border:1px solid cyan;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.social-links a:hover{
+    background:cyan;
+    color:black;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#111;
+    margin-top:60px;
+}
+
+footer h3{
+    color:cyan;
+    margin-bottom:10px;
+}
+
+/* Loader */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:#0d1117;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+#loader h1{
+    color:cyan;
+    font-size:45px;
+}
+
+/* Cursor Glow */
+
+#cursor-glow{
+    position:fixed;
+    width:250px;
+    height:250px;
+    background:radial-gradient(circle, rgba(0,255,255,.2), transparent 70%);
+    border-radius:50%;
+    pointer-events:none;
+    transform:translate(-50%,-50%);
+    z-index:-1;
+}
+
+/* Scroll To Top */
+
+#topBtn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:cyan;
+    color:black;
+    font-size:20px;
+    cursor:pointer;
+    display:none;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        width:95%;
+        gap:10px;
+        padding:10px;
+        flex-wrap:wrap;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero-img{
+        width:140px;
+        height:140px;
+    }
+
+    .study-card,
+    .project{
+        width:100%;
+    }
+
+    h2{
+        font-size:30px;
+    }
+
+}
+/* Resume */
+
+#resume{
+    text-align:center;
+}
+
+#resume p{
+    margin-bottom:20px;
+}
+/* CGPA */
+
+#cgpa{
+    text-align:center;
+}
+
+#cgpaResult{
+    color:cyan;
+    margin-top:20px;
+}
+/* Notes */
+
+#notes{
+    text-align:center;
+}
+
+#notes .study-card{
+    display:inline-block;
+}
+/* Marks Calculator */
+
+#marks{
+    text-align:center;
+}
+
+#marks h3{
+    margin-top:15px;
+    color:cyan;
+}
+/* Daily Task Manager */
+
+#tasks{
+    text-align:center;
+}
+
+#taskList{
+    list-style:none;
+    margin-top:20px;
+    padding:0;
+}
+
+#taskList li{
+    background:#222;
+    margin:10px 0;
+    padding:12px;
+    border-radius:10px;
+    color:white;
+}
+/* Smart Calculator */
+
+#calculator{
+    text-align:center;
+}
+
+#calculator button{
+    width:100%;
+    margin-top:10px;
+}
+
+#calcResult{
+    margin-top:20px;
+    color:cyan;
+}
+/* Search */
+
+#search{
+    text-align:center;
+    margin-top:120px;
+}
+
+#search input{
+    width:300px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+}
+
+#search button{
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    background:cyan;
+    cursor:pointer;
+}
+/* Study Planner */
+
+#planner{
+    text-align:center;
+}
+
+#plannerList{
+    list-style:none;
+    margin-top:20px;
+    padding:0;
+}
+
+#plannerList li{
+    background:#222;
+    color:white;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+}
+/* Dashboard */
+
+#dashboard{
+    text-align:center;
+}
+
+.dashboard-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.dashboard-card{
+    width:220px;
+    padding:25px;
+    background:rgba(255,255,255,.08);
+    border-radius:20px;
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px cyan;
+}
+
+.dashboard-card h1{
+    color:cyan;
+    margin-top:15px;
+    font-size:40px;
+}
+/* Attendance Calculator */
+
+#attendance{
+    text-align:center;
+}
+
+#attendanceResult{
+    margin-top:20px;
+    color:cyan;
+}
+/* Exam Countdown */
+
+#countdown{
+    text-align:center;
+}
+
+#countdownResult{
+    color:cyan;
+    margin-top:20px;
+}
+/* Study Streak */
+
+#streak{
+    text-align:center;
+}
+
+#streakCount{
+    color:cyan;
+    margin-bottom:20px;
+    font-size:30px;
+}
+/* Student Profile */
+
+#profile{
+    text-align:center;
+}
+
+.profile-card{
+    max-width:400px;
+    margin:30px auto;
+    padding:30px;
+    background:rgba(255,255,255,.08);
+    border-radius:20px;
+    transition:.3s;
+}
+
+.profile-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px cyan;
+}
+
+.profile-card img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid cyan;
+    margin-bottom:20px;
+}
+
+.profile-info{
+    margin:20px 0;
+}
+
+.profile-info p{
+    margin:10px 0;
+}
+/* Light Theme */
+
+.light-mode{
+
+    background:#f5f5f5;
+
+    color:#111;
+
+}
+
+.light-mode nav{
+
+    background:white;
+
+}
+
+.light-mode .study-card,
+.light-mode .project,
+.light-mode .profile-card,
+.light-mode .dashboard-card{
+
+    background:#ffffff;
+
+    color:#111;
+
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+
+}
+
+.light-mode .btn{
+
+    background:#0077ff;
+
+    color:white;
+
+}
+
+.light-mode input,
+.light-mode textarea,
+.light-mode select{
+
+    background:white;
+
+    color:black;
+
+}
+/* Login */
+
+#login{
+    text-align:center;
+}
+
+#login .study-card{
+    max-width:400px;
+    margin:30px auto;
+}
+
+#login input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    border:none;
+}
+
+#loginMessage{
+    margin-top:15px;
+    color:cyan;
+    font-weight:bold;
+}
+/* Signup */
+
+#signup{
+    text-align:center;
+}
+
+#signup .study-card{
+    max-width:400px;
+    margin:30px auto;
+}
+
+#signup input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+}
+
+#signupMessage{
+    margin-top:15px;
+    color:lime;
+    font-weight:bold;
+}
+/* Edit Profile */
+
+#editProfile{
+    text-align:center;
+}
+
+#editProfile .study-card{
+    max-width:450px;
+    margin:30px auto;
+}
+
+#profileStatus{
+    margin-top:20px;
+    color:lime;
+}
+/* Settings */
+
+#settings{
+    text-align:center;
+}
+
+#settings .study-card{
+    max-width:400px;
+    margin:30px auto;
+}
+
+#settings button{
+    width:100%;
+    margin:10px 0;
+}
+/* Notifications */
+
+#notifications{
+    text-align:center;
+}
+
+#notifyText{
+    color:cyan;
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+/* Website Statistics */
+
+#stats{
+    text-align:center;
+}
+/* Logo */
+
+.logo{
+
+    text-align:center;
+
+    margin-top:100px;
+
+}
+
+.logo img{
+
+    width:120px;
+
+    transition:.4s;
+
+}
+
+.logo img:hover{
+
+    transform:rotate(360deg) scale(1.1);
+
+}
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media (max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        gap:10px;
+
+        width:90%;
+
+        padding:15px;
+
+    }
+
+    .hero h1{
+
+        font-size:32px;
+
+    }
+
+    .hero h3{
+
+        font-size:20px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .hero-img{
+
+        width:140px;
+
+        height:140px;
+
+    }
+
+    .dashboard-box{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .dashboard-card{
+
+        width:90%;
+
+    }
+
+    .study-card{
+
+        width:90%;
+
+        margin:auto;
+
+    }
+
+    input,
+    textarea,
+    select,
+    button{
+
+        width:100%;
+
+    }
+
+    .social-links{
+
+        display:flex;
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    footer{
+
+        padding:20px;
+
+        text-align:center;
+
+    }
+
+}
+
+    /* Button Hover */
+
+.btn{
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 20px cyan;
+
+}/* Search Box */
+
+#searchNotes{
+
+    width:80%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    margin-bottom:30px;
+
+    font-size:18px;
+
+}
+/* Progress */
+
+progress{
+
+width:100%;
+
+height:25px;
+
+margin-top:20px;
+
+}
